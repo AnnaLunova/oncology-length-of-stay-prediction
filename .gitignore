@@ -1,0 +1,50 @@
+# Large or local data files
+/data/*.csv
+/data/*.xlsx
+/data/*.xls
+/data/*.json
+/data/*.parquet
+/data/*.zip
+/data/*.gz
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Model artifacts
+# Keep this commented out if you plan to submit the model pickle.
+# models/*.pkl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+*.env
+.env.*
+secrets.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
